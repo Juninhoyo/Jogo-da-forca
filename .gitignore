@@ -1,0 +1,22 @@
+# Ignorar pastas de build
+bin/
+obj/
+
+# Arquivos de usuário do Visual Studio
+*.user
+*.suo
+
+# Pasta do VSCode
+.vscode/
+
+# Arquivos temporários
+*.tmp
+*.log
+
+# Build do .NET
+*.dll
+*.pdb
+*.cache
+
+# Ignorar publicações
+publish/
