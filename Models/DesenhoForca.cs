@@ -39,7 +39,7 @@ namespace JogoDaForca.Models
             |       O
             |      /|
             |
-            _|_
+           _|_
             ",
             @"
             _______
@@ -47,7 +47,7 @@ namespace JogoDaForca.Models
             |       O
             |      /|\
             |
-            _|_
+           _|_
             ",
             @"
             _______
@@ -55,7 +55,7 @@ namespace JogoDaForca.Models
             |       O
             |      /|\
             |      /
-            _|_
+           _|_
             ",
             @"
             _______
@@ -63,7 +63,7 @@ namespace JogoDaForca.Models
             |       O
             |      /|\
             |      / \
-            _|_
+           _|_
             "
         };
         public void MostrarEtapa(int erros)
